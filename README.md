@@ -24,8 +24,6 @@
 - Creating cross-platform mobile applications using **Flutter, Dart, Riverpod, Bloc, and Firebase**.
 - Implementing efficient state management, authentication, API integration, and reusable application architectures.
 - Working with **PostgreSQL, MySQL, MongoDB, and Firebase** for database management and application development.
-- Leveraging AI-powered development tools like **ChatGPT and Claude** to improve productivity and problem-solving.
-- Passionate about writing clean, maintainable code and building **scalable, production-ready applications**.
 
 <br clear="right"/>
 
