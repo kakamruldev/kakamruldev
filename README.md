@@ -19,11 +19,13 @@
 
 <img align="right" alt="Coding animation" width="300" src="./assets/gif/work.gif"/>
 
--  Building modern, responsive web applications using **React, Next.js, JavaScript, and Tailwind CSS**.
--  Developing scalable backend services and RESTful APIs with **Node.js and Express.js**.
--  Creating cross-platform mobile applications using **Flutter, Dart, Riverpod and Bloc**.
--  Working with **SQL, MongoDB, and Firebase** for database management and application services.
--  Building, deploying, and maintaining **production-ready web applications and backend services**.
+- Building modern, responsive web applications using **JavaScript, TypeScript, React.js, Next.js, and Tailwind CSS**.
+- Developing scalable backend applications and RESTful APIs using **Node.js, Express.js, and PostgreSQL**.
+- Creating cross-platform mobile applications using **Flutter, Dart, Riverpod, Bloc, and Firebase**.
+- Implementing efficient state management, authentication, API integration, and reusable application architectures.
+- Working with **PostgreSQL, MySQL, MongoDB, and Firebase** for database management and application development.
+- Leveraging AI-powered development tools like **ChatGPT and Claude** to improve productivity and problem-solving.
+- Passionate about writing clean, maintainable code and building **scalable, production-ready applications**.
 
 <br clear="right"/>
 
